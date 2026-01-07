@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据分析</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于我</a></li>
+                <li><a href="portfolio.html">作品集</a></li>
+                <li><a href="blog.html">博客</a></li>
+                <li><a href="analytics.html">数据分析</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="analytics">
+            <h1>数据分析</h1>
+            <div class="chart-container">
+                <h2>月度访问量</h2>
+                <canvas id="visitorsChart"></canvas>
+            </div>
+            <div class="chart-container">
+                <h2>用户来源</h2>
+                <canvas id="sourcesChart"></canvas>
+            </div>
+            <div class="chart-container">
+                <h2>用户设备</h2>
+                <canvas id="devicesChart"></canvas>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 个人网站. All rights reserved.</p>
+    </footer>
+    <script src="analytics.js"></script>
+</body>
+</html>
